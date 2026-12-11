@@ -11,10 +11,10 @@ Para evitar que VS Code autocomplete o cierre etiquetas automáticamente, añade
 ```jsonc
 
   ,
-  "editor.suggestOnTriggerCharacters": false,
-  "editor.quickSuggestions": false,
+  "editor.suggestOnTriggerCharacters": true,
+  "editor.quickSuggestions": true,
   "editor.inlineSuggest.enabled": false,
-  "editor.acceptSuggestionOnEnter": "off",
+  "editor.acceptSuggestionOnEnter": "on",
   "editor.tabCompletion": "off",
   "editor.snippetSuggestions": "none",
 
@@ -30,5 +30,6 @@ Para evitar que VS Code autocomplete o cierre etiquetas automáticamente, añade
 
   "editor.formatOnType": false
 
-### 3.Ahora guarda y no vulvas a abrir o almenos no lo cambies hasta que acabe el curso
-  -un placer
+"Repositorio original creado por nuestro querido profesor Jesús Arcís."
+
+
