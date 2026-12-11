@@ -12,10 +12,10 @@ Para evitar que VS Code autocomplete o cierre etiquetas automáticamente, añade
 
   ,
   "editor.suggestOnTriggerCharacters": false,
-  "editor.quickSuggestions": false,
-  "editor.inlineSuggest.enabled": false,
+  "editor.quickSuggestions": true,
+  "editor.inlineSuggest.enabled": true,
   "editor.acceptSuggestionOnEnter": "off",
-  "editor.tabCompletion": "off",
+  "editor.tabCompletion": "on",
   "editor.snippetSuggestions": "none",
 
   "editor.autoClosingBrackets": "never",
@@ -30,4 +30,10 @@ Para evitar que VS Code autocomplete o cierre etiquetas automáticamente, añade
 
   "editor.formatOnType": false
 
+### 3.Ahora guarda y no vulvas a abrir o almenos no lo cambies hasta que acabe el curso
+  -un placer
+  -Vaya bien muy bien de hechog
 
+-Roberto
+-11/12/2026
+-Roberyck
